@@ -1,0 +1,10 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: black;
+}
+.nav-link:hover{
+    border-bottom: 2px solid red;
+    transition: 0.5s ease;
+}
